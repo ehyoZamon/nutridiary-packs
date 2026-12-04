@@ -1,0 +1,24 @@
+{
+  "format": "nutridiary-pack-index",
+  "formatVersion": 1,
+  "packs": [
+    {
+      "id": "usda-extra",
+      "version": 1,
+      "title": {
+        "en": "USDA: extra foods",
+        "ru": "USDA: дополнительные продукты"
+      },
+      "description": {
+        "en": "352 foods from USDA FoodData Central: dairy, meat, seafood, flours, puffed grains and more.",
+        "ru": "352 продукта из USDA FoodData Central: молочные продукты, мясо, морепродукты, мука, воздушные злаки и другое."
+      },
+      "url": "https://ehyozamon.github.io/nutridiary-packs/packs/usda-extra-v1.json.gz",
+      "size": 543513,
+      "sha256": "826ac4a036a08213a87496e95f686f1a7d30ba0f0c0db30dc36bb5df3f036f47",
+      "productCount": 352,
+      "formatVersion": 1
+    }
+  ],
+  "updatedAt": "2026-12-04T02:48:39.934Z"
+}
