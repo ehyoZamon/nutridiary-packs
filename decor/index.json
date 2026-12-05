@@ -1,0 +1,17 @@
+{
+  "format": "nutridiary-decor-index",
+  "formatVersion": 1,
+  "updatedAt": "2026-12-05T08:55:06.204Z",
+  "decors": [
+    {
+      "id": "new-year",
+      "version": 1,
+      "start": "2026-12-20",
+      "end": "2027-01-10",
+      "minAppVersion": "1.0.0",
+      "url": "new-year-v1.json",
+      "size": 10994,
+      "sha256": "f3ff2fa0b2167322bb2837170b105ef3eb01f9b64015c606c9222f606e7fd636"
+    }
+  ]
+}
